@@ -1,2 +1,15 @@
-# 240104009-udb-task
+# Cara Menjalankan Aplikasi (MySQL + phpMyAdmin)
+
+## 1. Jalankan Docker Compose
+docker compose up -d
+
+## 2. Akses phpMyAdmin
+http://localhost:8080
+
+Login:
+- user: root
+- password: root123
+
+## 3. Menghentikan Container
+docker compose down# 240104009-udb-task
 tugas manajemen jaringan
